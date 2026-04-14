@@ -1,0 +1,39 @@
+/* 🌌 Fondo */
+.usuarios-container {
+  min-height: 100vh;
+  padding: 40px;
+  background: #0a0a0a;
+  font-family: 'Orbitron', sans-serif;
+  color: white;
+}
+
+/* ✨ Título */
+.usuarios-container h2 {
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff;
+  margin-bottom: 20px;
+}
+
+/* 📋 Lista */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* 👤 Tarjetas */
+.user-card {
+  display: block;
+  background: black;
+  padding: 15px;
+  margin-bottom: 10px;
+  border: 1px solid #ff00ff;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* 🔥 Hover */
+.user-card:hover {
+  background: #111;
+  box-shadow: 0 0 10px #ff00ff, 0 0 20px #00f7ff33;
+  transform: translateX(5px);
+}
